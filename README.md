@@ -326,4 +326,5 @@ Tokens WordPiece (23 tokens):
 - Schuster, M., & Nakamura, K. (2012). *Japanese and Korean Voice Search*. ICASSP 2012.
 - [Hugging Face Tokenizers Documentation](https://huggingface.co/docs/transformers/main_classes/tokenizer)
 
-*O uso de IA foi feito para auxiliar no entendimento do laboratório e na geração de textos complementares
+*O uso de IA foi feito para auxiliar no entendimento do laboratório e na geração de textos complementares.
+
